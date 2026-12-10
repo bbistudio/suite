@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
+<script id="bbi-storage-compat">(function(){try{var s=window.localStorage;s.getItem('__bbi_probe__');}catch(e){var m=Object.create(null);var s={getItem:function(k){return Object.prototype.hasOwnProperty.call(m,k)?m[k]:null;},setItem:function(k,v){m[String(k)]=String(v);},removeItem:function(k){delete m[k];},clear:function(){m=Object.create(null);},key:function(i){return Object.keys(m)[i]||null;},get length(){return Object.keys(m).length;}};try{Object.defineProperty(window,'localStorage',{configurable:true,value:s});}catch(_){} }}());</script>
 <meta charset="utf-8"/>
 <meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
 <meta content="#0f766e" name="theme-color"/>
@@ -749,6 +750,7 @@ body:after{content:"";position:fixed;inset:0;z-index:1000;pointer-events:none;op
 <iframe allow="clipboard-read; clipboard-write" class="module-frame active" id="frame-costing" srcdoc="&lt;!DOCTYPE html&gt;
 &lt;html lang=&quot;id&quot;&gt;
 &lt;head&gt;
+&lt;script id=&quot;bbi-storage-compat&quot;&gt;(function(){try{var s=window.localStorage;s.getItem(&#x27;__bbi_probe__&#x27;);}catch(e){var m=Object.create(null);var s={getItem:function(k){return Object.prototype.hasOwnProperty.call(m,k)?m[k]:null;},setItem:function(k,v){m[String(k)]=String(v);},removeItem:function(k){delete m[k];},clear:function(){m=Object.create(null);},key:function(i){return Object.keys(m)[i]||null;},get length(){return Object.keys(m).length;}};try{Object.defineProperty(window,&#x27;localStorage&#x27;,{configurable:true,value:s});}catch(_){} }}());&lt;/script&gt;
   &lt;meta charset=&quot;UTF-8&quot; /&gt;
   &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0, viewport-fit=cover&quot; /&gt;
   &lt;link rel=&quot;preconnect&quot; href=&quot;https://jobjwlibxduhrdetylbg.supabase.co&quot; crossorigin&gt;
@@ -2271,20 +2273,27 @@ body:after{content:&quot;&quot;;position:fixed;inset:0;z-index:1000;pointer-even
           &lt;/div&gt;
           &lt;div class=&quot;form-group&quot;&gt;
             &lt;label for=&quot;hargaAluKg&quot;&gt;Pipa Alu / Kg (Rp)&lt;/label&gt;
-            &lt;input type=&quot;number&quot; class=&quot;num-font calc-trigger&quot; id=&quot;hargaAluKg&quot; value=&quot;121000&quot; min=&quot;0&quot; /&gt;
-            &lt;span class=&quot;rate-source-note&quot;&gt;Usulan RnD: 121.000 (1 Des 2026)&lt;/span&gt;
+            &lt;input type=&quot;number&quot; class=&quot;num-font calc-trigger&quot; id=&quot;hargaAluKg&quot; value=&quot;92000&quot; min=&quot;0&quot; /&gt;
+            &lt;span class=&quot;rate-source-note&quot;&gt;Owner (21 Okt 2026): Rp 92.000/kg&lt;/span&gt;
           &lt;/div&gt;
         &lt;/div&gt;
         &lt;div class=&quot;grid-2&quot;&gt;
           &lt;div class=&quot;form-group&quot;&gt;
-            &lt;label for=&quot;tarifFrameStd&quot;&gt;Ongkos Frame / Kg&lt;/label&gt;
-            &lt;input type=&quot;number&quot; class=&quot;num-font calc-trigger&quot; id=&quot;tarifFrameStd&quot; value=&quot;30000&quot; min=&quot;0&quot; /&gt;
-            &lt;span class=&quot;rate-source-note&quot;&gt;Usulan RnD: 30.000 (1 Des 2026)&lt;/span&gt;
+            &lt;label for=&quot;tarifFrameStd&quot;&gt;Ongkos Frame Full Weaving / Kg&lt;/label&gt;
+            &lt;input type=&quot;number&quot; class=&quot;num-font calc-trigger&quot; id=&quot;tarifFrameStd&quot; value=&quot;25000&quot; min=&quot;0&quot; /&gt;
+            &lt;span class=&quot;rate-source-note&quot;&gt;Owner (13 Nov 2026): Rp 25.000/kg untuk full weaving&lt;/span&gt;
           &lt;/div&gt;
           &lt;div class=&quot;form-group&quot;&gt;
             &lt;label for=&quot;tarifFrameExp&quot;&gt;Bahan Frame Expose / Kg&lt;/label&gt;
             &lt;input type=&quot;number&quot; class=&quot;num-font calc-trigger&quot; id=&quot;tarifFrameExp&quot; value=&quot;141000&quot; min=&quot;0&quot; /&gt;
-            &lt;span class=&quot;rate-source-note&quot;&gt;Usulan RnD / HARGA: 141.000&lt;/span&gt;
+            &lt;span class=&quot;rate-source-note&quot;&gt;Bahan expose: Rp 141.000/kg + ongkos expose Rp 30.000/kg&lt;/span&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;grid-2&quot;&gt;
+          &lt;div class=&quot;form-group&quot;&gt;
+            &lt;label for=&quot;tarifFrameExpOngkos&quot;&gt;Ongkos Frame Expose / Kg&lt;/label&gt;
+            &lt;input type=&quot;number&quot; class=&quot;num-font calc-trigger&quot; id=&quot;tarifFrameExpOngkos&quot; value=&quot;30000&quot; min=&quot;0&quot; /&gt;
+            &lt;span class=&quot;rate-source-note&quot;&gt;Owner (13 Nov 2026): Rp 30.000/kg&lt;/span&gt;
           &lt;/div&gt;
         &lt;/div&gt;
         &lt;div class=&quot;grid-3&quot;&gt;
@@ -2338,13 +2347,18 @@ body:after{content:&quot;&quot;;position:fixed;inset:0;z-index:1000;pointer-even
 
         &lt;div class=&quot;section-divider&quot;&gt;Parameter Harga Pabrik (Bagian 5)&lt;/div&gt;
         &lt;div class=&quot;form-group&quot;&gt;
-          &lt;label for=&quot;packingCategory&quot;&gt;Kategori Produk &amp; Packing (Rp)&lt;/label&gt;
+          &lt;label for=&quot;packingCategory&quot;&gt;Tarif Packing sesuai Sheet HARGA (Rp)&lt;/label&gt;
           &lt;select id=&quot;packingCategory&quot;&gt;
-            &lt;option value=&quot;30000&quot; selected&gt;Kursi / Kursi Bar / Coffee Table — Packing Rp 30.000&lt;/option&gt;
-            &lt;option value=&quot;24000&quot;&gt;Side Table (Usulan Bawah) — Packing Rp 24.000&lt;/option&gt;
-            &lt;option value=&quot;34000&quot;&gt;Dining Table (Usulan Atas) — Packing Rp 34.000&lt;/option&gt;
-            &lt;option value=&quot;45000&quot;&gt;Sofa Kecil / Besar (Usulan Tengah) — Packing Rp 45.000&lt;/option&gt;
-            &lt;option value=&quot;60000&quot;&gt;Sunbed / Daybed (Usulan Tengah) — Packing Rp 60.000&lt;/option&gt;
+            &lt;option value=&quot;30000&quot; selected&gt;Kursi / Kursi Bar / Coffee Table — Rp 30.000&lt;/option&gt;
+            &lt;option value=&quot;24000&quot;&gt;Side Table — Rp 24.000&lt;/option&gt;
+            &lt;option value=&quot;34000&quot;&gt;Dining Table — Rp 34.000&lt;/option&gt;
+            &lt;option value=&quot;35000&quot;&gt;Sofa kecil — ukuran 1 — Rp 35.000&lt;/option&gt;
+            &lt;option value=&quot;45000&quot;&gt;Sofa kecil — ukuran 2 — Rp 45.000&lt;/option&gt;
+            &lt;option value=&quot;55000&quot;&gt;Sofa kecil — ukuran 3 — Rp 55.000&lt;/option&gt;
+            &lt;option value=&quot;40000&quot;&gt;Sofa besar — ukuran 1 — Rp 40.000&lt;/option&gt;
+            &lt;option value=&quot;50000&quot;&gt;Sofa besar — ukuran 2 / Sunbed — Rp 50.000&lt;/option&gt;
+            &lt;option value=&quot;60000&quot;&gt;Sofa besar — ukuran 3 — Rp 60.000&lt;/option&gt;
+            &lt;option value=&quot;70000&quot;&gt;Daybed M / L — Rp 70.000&lt;/option&gt;
             &lt;option value=&quot;custom&quot;&gt;Input Packing Manual (Rp)&lt;/option&gt;
           &lt;/select&gt;
         &lt;/div&gt;
@@ -2907,20 +2921,16 @@ body:after{content:&quot;&quot;;position:fixed;inset:0;z-index:1000;pointer-even
     autoSaveDelayMs: 2500
   };
 
+  // Tarif packing final mengikuti sheet HARGA (Owner, 9 Des 2026).
   const KATEGORI_TO_PACKING = {
-    kursi: &#x27;30000&#x27;,
-    side_table: &#x27;24000&#x27;,
-    dining_table: &#x27;34000&#x27;,
-    sofa: &#x27;45000&#x27;,
-    sunbed_daybed: &#x27;60000&#x27;
+    kursi: &#x27;30000&#x27;, side_table: &#x27;24000&#x27;, dining_table: &#x27;34000&#x27;,
+    sofa: &#x27;45000&#x27;, sunbed_daybed: &#x27;50000&#x27;
   };
-
   const PACKING_TO_KATEGORI = {
-    &#x27;30000&#x27;: &#x27;kursi&#x27;,
-    &#x27;24000&#x27;: &#x27;side_table&#x27;,
-    &#x27;34000&#x27;: &#x27;dining_table&#x27;,
-    &#x27;45000&#x27;: &#x27;sofa&#x27;,
-    &#x27;60000&#x27;: &#x27;sunbed_daybed&#x27;
+    &#x27;30000&#x27;: &#x27;kursi&#x27;, &#x27;24000&#x27;: &#x27;side_table&#x27;, &#x27;34000&#x27;: &#x27;dining_table&#x27;,
+    &#x27;35000&#x27;: &#x27;sofa&#x27;, &#x27;40000&#x27;: &#x27;sofa&#x27;, &#x27;45000&#x27;: &#x27;sofa&#x27;,
+    &#x27;50000&#x27;: &#x27;sunbed_daybed&#x27;, &#x27;55000&#x27;: &#x27;sofa&#x27;, &#x27;60000&#x27;: &#x27;sofa&#x27;,
+    &#x27;70000&#x27;: &#x27;sunbed_daybed&#x27;
   };
 
   const MASTER_DATA = {
@@ -3008,6 +3018,12 @@ body:after{content:&quot;&quot;;position:fixed;inset:0;z-index:1000;pointer-even
       { name: &quot;Sock 7cm&quot;, cat: &quot;manual&quot;, defaultPrice: 0 }
     ],
     acc: [
+      { code: &quot;SDS.HWH.M8x70&quot;, name: &quot;Baut drilling M8x70&quot;, unit: &quot;Pcs&quot;, price: 550 },
+      { code: &quot;MBHM8.40&quot;, name: &quot;Mur-baut M8x40&quot;, unit: &quot;Pcs&quot;, price: 1000 },
+      { code: &quot;RPM5&quot;, name: &quot;Ring plat Ø5&quot;, unit: &quot;Pcs&quot;, price: 475 },
+      { code: &quot;RNG.M8&quot;, name: &quot;Ring plat M8 galvanis&quot;, unit: &quot;Pcs&quot;, price: 250 },
+      { code: &quot;RNG.M6&quot;, name: &quot;Ring plat M6 galvanis&quot;, unit: &quot;Pcs&quot;, price: 200 },
+      { code: &quot;ISpt&quot;, name: &quot;Iron spring putih&quot;, unit: &quot;Pcs&quot;, price: 85000 },
       { code: &quot;ANKALL&quot;, name: &quot;Aluminium Chrom Anker Sunbed&quot;, unit: &quot;Pcs&quot;, price: 17500 },
       { code: &quot;BD13-O24&quot;, name: &quot;Bosh Drat 13mm - Open A ( ØLuar 24mm)&quot;, unit: &quot;Pcs&quot;, price: 4500 },
       { code: &quot;BD6-C16&quot;, name: &quot;Bosh Drat 6mm - Close ( Ø Luar 16mm)&quot;, unit: &quot;Pcs&quot;, price: 4500 },
@@ -3185,7 +3201,7 @@ body:after{content:&quot;&quot;;position:fixed;inset:0;z-index:1000;pointer-even
   function computeCosting() {
     const panjangBtg = numVal(&#x27;panjangBatang&#x27;) || 600;
     const hargaAluKg = numVal(&#x27;hargaAluKg&#x27;);
-    const tarifOngkosFrame = numVal(&#x27;tarifFrameStd&#x27;);
+    const tarifOngkosFrame = state.frameType === &#x27;exposed&#x27; ? numVal(&#x27;tarifFrameExpOngkos&#x27;) : numVal(&#x27;tarifFrameStd&#x27;);
     const tarifBahanExpose = numVal(&#x27;tarifFrameExp&#x27;);
     const tarifPcStd = numVal(&#x27;tarifPcStd&#x27;);
     const tarifWoodGrain = numVal(&#x27;tarifWoodGrain&#x27;);
@@ -3876,6 +3892,7 @@ body:after{content:&quot;&quot;;position:fixed;inset:0;z-index:1000;pointer-even
         hargaAluKg: document.getElementById(&#x27;hargaAluKg&#x27;).value,
         tarifFrameStd: document.getElementById(&#x27;tarifFrameStd&#x27;).value,
         tarifFrameExp: document.getElementById(&#x27;tarifFrameExp&#x27;).value,
+        tarifFrameExpOngkos: document.getElementById(&#x27;tarifFrameExpOngkos&#x27;).value,
         tarifPcStd: document.getElementById(&#x27;tarifPcStd&#x27;).value,
         tarifWoodGrain: document.getElementById(&#x27;tarifWoodGrain&#x27;).value,
         tarifKakiTirus: document.getElementById(&#x27;tarifKakiTirus&#x27;).value,
@@ -4062,6 +4079,15 @@ body:after{content:&quot;&quot;;position:fixed;inset:0;z-index:1000;pointer-even
         const el = document.getElementById(k);
         if (el) el.value = v;
       });
+      // Migrasi tarif default versi lama ke keputusan owner. Nilai custom lain tetap dipertahankan.
+      const aluRate = document.getElementById(&#x27;hargaAluKg&#x27;);
+      if (Number(aluRate.value) === 121000) aluRate.value = 92000;
+      const fullWeavingRate = document.getElementById(&#x27;tarifFrameStd&#x27;);
+      if (Number(fullWeavingRate.value) === 30000) fullWeavingRate.value = 25000;
+    }
+    // Rekaman lama belum memiliki kolom ongkos expose terpisah.
+    if (!p.rates || p.rates.tarifFrameExpOngkos === undefined) {
+      document.getElementById(&#x27;tarifFrameExpOngkos&#x27;).value = 30000;
     }
 
     if (p.packingCategory) {
@@ -5320,6 +5346,7 @@ body:after{content:&quot;&quot;;position:fixed;inset:0;z-index:1000;pointer-even
 
 &lt;html lang=&quot;id&quot;&gt;
 &lt;head&gt;
+&lt;script id=&quot;bbi-storage-compat&quot;&gt;(function(){try{var s=window.localStorage;s.getItem(&#x27;__bbi_probe__&#x27;);}catch(e){var m=Object.create(null);var s={getItem:function(k){return Object.prototype.hasOwnProperty.call(m,k)?m[k]:null;},setItem:function(k,v){m[String(k)]=String(v);},removeItem:function(k){delete m[k];},clear:function(){m=Object.create(null);},key:function(i){return Object.keys(m)[i]||null;},get length(){return Object.keys(m).length;}};try{Object.defineProperty(window,&#x27;localStorage&#x27;,{configurable:true,value:s});}catch(_){} }}());&lt;/script&gt;
 &lt;meta charset=&quot;utf-8&quot;/&gt;
 &lt;meta content=&quot;width=device-width, initial-scale=1.0, viewport-fit=cover&quot; name=&quot;viewport&quot;/&gt;
 &lt;title&gt;BBI R&amp;D Studio — Technical Specification &amp; Development&lt;/title&gt;
@@ -8337,7 +8364,7 @@ a:not(.btn):hover { color:#1e40af !important; }
     try {
       var d=frame.contentDocument; if(!d || d.__bbiTariffAuditAttached) return;
       d.__bbiTariffAuditAttached=true;
-      var ids=['panjangBatang','hargaAluKg','tarifFrameStd','tarifFrameExp','tarifPcStd','tarifWoodGrain','tarifKakiTirus','rateSynthetic','rateHyacinthStd','rateHyacinthTwist','rateRopeSmall','rateRopeLarge'];
+      var ids=['panjangBatang','hargaAluKg','tarifFrameStd','tarifFrameExp','tarifFrameExpOngkos','tarifPcStd','tarifWoodGrain','tarifKakiTirus','rateSynthetic','rateHyacinthStd','rateHyacinthTwist','rateRopeSmall','rateRopeLarge'];
       var key='bbi_rnd_tariff_audit_v1';
       function read(){var o={};ids.forEach(function(id){var el=d.getElementById(id);if(el)o[id]=el.value;});return o;}
       var last=read();
@@ -8355,7 +8382,7 @@ a:not(.btn):hover { color:#1e40af !important; }
     var t = theme === 'dark' ? 'dark' : 'light';
     root.setAttribute('data-theme', t);
     shell.setAttribute('data-theme', t);
-    localStorage.setItem(THEME_KEY, t);
+    try { localStorage.setItem(THEME_KEY, t); } catch (_) {}
     var btn = document.getElementById('themeToggle');
     if (btn) btn.textContent = t === 'dark' ? '☀' : '◐';
     Object.values(frames).forEach(function(f) {
@@ -8363,7 +8390,7 @@ a:not(.btn):hover { color:#1e40af !important; }
     });
   }
   function initTheme() {
-    var saved = localStorage.getItem(THEME_KEY);
+    var saved = null; try { saved = localStorage.getItem(THEME_KEY); } catch (_) {}
     var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
     applyTheme(saved || (prefersDark ? 'dark' : 'light'));
   }
